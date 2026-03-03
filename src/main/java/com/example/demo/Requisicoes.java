@@ -30,4 +30,6 @@ public class Requisicoes {
 
         return host + "<br>" + agent;
     }
+
+    //incluir exe letra c
 }
